@@ -1,0 +1,18 @@
+        User
+         │
+         ▼
+   Streamlit Web UI
+         │
+         ▼
+   Query Interpreter
+ (Natural Language)
+         │
+         ▼
+   Pandas Data Engine
+     (Analysis)
+         │
+         ▼
+   Plotly Visualization
+         │
+         ▼
+     Dashboard Output

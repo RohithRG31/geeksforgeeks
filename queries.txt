@@ -1,0 +1,101 @@
+simple Queries one can ask:
+
+How has the average car price changed over the years?
+What is the average price for each car model?
+Which fuel type is most common?
+Do automatic cars cost more than manual cars?
+Which cars have the best fuel efficiency?
+
+
+Price Related Queries:
+These help understand car pricing trends.
+
+What is the average price for each car model?
+
+How has the average car price changed over the years?
+
+Which are the top 10 most expensive cars?
+
+Which car models are cheapest?
+
+What is the average price by transmission type?
+
+Do automatic cars cost more than manual cars?
+
+Which year has the highest priced cars?
+
+Mileage Related Queries:
+These help analyze car usage patterns.
+
+What is the average mileage by year?
+
+Which cars have the highest mileage?
+
+Do older cars have higher mileage?
+
+What is the average mileage for each model?
+
+How does mileage affect car price?
+
+Fuel Related Queries
+These help understand fuel usage trends.
+
+Which fuel type is most common?
+
+What is the fuel distribution in the dataset?
+
+Which fuel type gives the best mileage (MPG)?
+
+Which fuel type cars are most expensive?
+
+Engine Related Queries:
+These analyze engine performance.
+
+What is the average engine size by model?
+
+Which cars have the biggest engines?
+
+Do cars with bigger engines cost more?
+
+How does engine size affect fuel efficiency?
+
+Tax Related Queries:
+These help analyze car taxes.
+
+What is the average tax by year?
+
+Which cars have the highest tax?
+
+How does tax vary across models?
+
+Efficiency Queries:
+These help analyze fuel efficiency.
+
+Which cars have the best fuel efficiency?
+
+What is the average MPG by model?
+
+Do smaller engines have better MPG?
+
+Comparison Queries:
+These show comparisons between categories.
+
+Compare average price across car models
+
+Compare fuel efficiency across models
+
+Compare average mileage across years
+
+Compare price across transmission types
+
+ Insight / Trend Queries:
+These make your dashboard look more AI-like.
+
+What factors affect car price the most?
+
+How does engine size impact fuel efficiency?
+
+What trends do we see in car prices over time?
+
+What is the relationship between mileage and price?
+
